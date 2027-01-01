@@ -215,15 +215,27 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
   width: 55vw;
   max-width: 700px;
   opacity: 0.08;
-  animation: slowRotate 60s linear infinite;
   pointer-events: none;
 }
 .hero-chakra-bg { mix-blend-mode: screen; }
 /* Invert so the logo's navy wordmark turns light and shows under screen blending */
-.chakra-watermark { width: 100%; filter: invert(1) hue-rotate(180deg); }
+.chakra-watermark {
+  display: block;
+  width: 100%;
+  filter: invert(1) hue-rotate(180deg);
+  animation: slowRotate 60s linear infinite;
+}
+.lotus-watermark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 38%;
+  transform: translate(-50%, -50%);
+  filter: invert(1) hue-rotate(180deg);
+}
 @keyframes slowRotate {
-  from { transform: translateY(-50%) rotate(0deg); }
-  to   { transform: translateY(-50%) rotate(360deg); }
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
 }
 .hero-content {
   position: relative;
