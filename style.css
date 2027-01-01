@@ -148,7 +148,7 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
   padding: 3px;
   background: transparent;
   border-radius: 50%;
-  border: 1px solid var(--border);
+  border: 0.25px solid var(--border);
 }
 .nav-logo em { color: var(--gold); font-style: italic; }
 
