@@ -139,7 +139,6 @@ button { cursor: pointer; background: none; border: none; font-family: inherit; 
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 600;
-  color: var(--white);
 }
 .nav-logo img {
   width: 36px; height: 36px;
